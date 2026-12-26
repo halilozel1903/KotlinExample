@@ -14,6 +14,8 @@
 | Collections | [Arrays](src/main/kotlin/Arrays.kt), [Lists](src/main/kotlin/Lists.kt), [Sets](src/main/kotlin/Sets.kt), [Maps](src/main/kotlin/Maps.kt) |
 | Classes | [Classes](src/main/kotlin/Classes.kt), [Constructors](src/main/kotlin/Constructors.kt), [DataClasses](src/main/kotlin/DataClasses.kt), [Polymorphism](src/main/kotlin/Polymorphism.kt) |
 
+<img src="docs/screenshots/output.png" width="562" alt="Terminal with the output of ./gradlew -q run -Pexample=Strings">
+
 ## Run
 
 Open the project in IntelliJ IDEA or Android Studio and click the arrow next to a `main` function, or use the command line:
